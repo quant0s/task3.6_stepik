@@ -8,6 +8,7 @@ def test_guest_should_see_add_to_basket_button(browser):
     link = "http://selenium1py.pythonanywhere.com/catalogue/coders-at-work_207/"
     browser.get(link)
 
+    # Пауза по условию задания Stepik, чтобы успеть визуально проверить язык на кнопке
     time.sleep(30)
 
     try:
